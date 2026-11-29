@@ -48,9 +48,9 @@ export default function Footer() {
         </div>
       </div>
       <div className="border-t border-line">
-        <div className="mx-auto flex max-w-shell flex-col gap-2 px-6 py-6 text-center text-xs text-muted md:flex-row md:items-center md:justify-between md:text-left">
+        <div className="mx-auto flex max-w-shell flex-col gap-2 px-6 py-5 text-center text-xs text-muted md:flex-row md:flex-wrap md:items-center md:justify-between md:gap-4 md:text-left">
           <p>&copy; {new Date().getFullYear()} LIBAS. All rights reserved.</p>
-          <p>Tradition, tailored for today.</p>
+          <p className="md:ml-auto">Tradition, tailored for today.</p>
         </div>
       </div>
     </footer>
