@@ -35,6 +35,7 @@ export default function Footer() {
             <li><Link to="/login" className="transition-colors hover:text-ink">Sign in</Link></li>
             <li><Link to="/register" className="transition-colors hover:text-ink">Create account</Link></li>
             <li><Link to="/account/orders" className="transition-colors hover:text-ink">My orders</Link></li>
+            <li><Link to="/admin/orders" className="transition-colors hover:text-ink">Order dashboard</Link></li>
             <li><Link to="/cart" className="transition-colors hover:text-ink">Cart</Link></li>
           </ul>
         </div>
@@ -43,7 +44,6 @@ export default function Footer() {
           <ul className="mt-3 space-y-2">
             <li>Free shipping over Rs 5,000</li>
             <li>Cash on delivery available</li>
-            <li><Link to="/admin/orders" className="transition-colors hover:text-ink">Order dashboard</Link></li>
           </ul>
         </div>
       </div>
