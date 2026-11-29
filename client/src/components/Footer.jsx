@@ -11,13 +11,13 @@ const SHOP_CATEGORIES = [
 export default function Footer() {
   return (
     <footer className="mt-24 border-t border-line bg-canvas">
-      <div className="mx-auto grid max-w-shell grid-cols-2 gap-8 px-6 py-12 text-sm text-muted md:grid-cols-4">
+      <div className="mx-auto grid max-w-shell grid-cols-2 gap-x-8 gap-y-10 px-6 py-12 text-sm text-muted md:grid-cols-4">
         <div>
-          <p className="font-semibold tracking-[0.2em] text-ink">LIBAS</p>
+          <p className="text-sm font-semibold tracking-[0.2em] text-ink">LIBAS</p>
           <p className="mt-3 leading-relaxed">Eastern wear stitched and shipped across Pakistan.</p>
         </div>
         <div>
-          <p className="font-medium text-ink">Shop</p>
+          <p className="text-xs font-medium uppercase tracking-[0.2em] text-ink">Shop</p>
           <ul className="mt-3 space-y-2">
             <li><Link to="/shop" className="transition-colors hover:text-ink">All products</Link></li>
             {SHOP_CATEGORIES.map((category) => (
@@ -30,7 +30,7 @@ export default function Footer() {
           </ul>
         </div>
         <div>
-          <p className="font-medium text-ink">Account</p>
+          <p className="text-xs font-medium uppercase tracking-[0.2em] text-ink">Account</p>
           <ul className="mt-3 space-y-2">
             <li><Link to="/login" className="transition-colors hover:text-ink">Sign in</Link></li>
             <li><Link to="/register" className="transition-colors hover:text-ink">Create account</Link></li>
@@ -39,7 +39,7 @@ export default function Footer() {
           </ul>
         </div>
         <div>
-          <p className="font-medium text-ink">Help</p>
+          <p className="text-xs font-medium uppercase tracking-[0.2em] text-ink">Help</p>
           <ul className="mt-3 space-y-2">
             <li>Free shipping over Rs 5,000</li>
             <li>Cash on delivery available</li>
