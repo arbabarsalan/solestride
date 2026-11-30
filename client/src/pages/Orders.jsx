@@ -127,18 +127,16 @@ export default function Orders() {
           <Link
             key={order.id}
             to={`/account/orders/${order.id}`}
-            className="flex flex-wrap items-baseline justify-between gap-x-8 gap-y-2 py-6 transition-colors hover:bg-surface"
+            className="flex flex-wrap items-center justify-between gap-x-8 gap-y-3 py-6 transition-colors hover:bg-surface"
           >
             <div className="min-w-40">
               <p className="font-medium">Order #{order.id}</p>
               <p className="mt-1 text-sm text-muted">{formatDate(order.created_at)}</p>
             </div>
-            <div>
+            <div className="flex flex-wrap items-center gap-x-8 gap-y-2 sm:ml-auto">
               <PaymentBadge method={order.payment_method} />
-            </div>
-            <div className="font-medium">{formatPKR(order.total_cents)}</div>
-            <div>
               <StatusBadge status={order.status} />
+              <span className="font-medium tabular-nums">{formatPKR(order.total_cents)}</span>
             </div>
           </Link>
         ))}
