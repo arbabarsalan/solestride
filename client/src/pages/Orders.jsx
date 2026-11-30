@@ -81,9 +81,11 @@ export default function Orders() {
                   <div className="h-4 w-24 animate-pulse motion-reduce:animate-none bg-line" />
                   <div className="h-3 w-32 animate-pulse motion-reduce:animate-none bg-surface" />
                 </div>
-                <div className="h-5 w-16 animate-pulse motion-reduce:animate-none bg-line" />
-                <div className="h-3 w-20 animate-pulse motion-reduce:animate-none bg-surface" />
-                <div className="h-5 w-16 animate-pulse motion-reduce:animate-none bg-line" />
+                <div className="flex items-center gap-x-8">
+                  <div className="h-5 w-24 animate-pulse motion-reduce:animate-none bg-line" />
+                  <div className="h-5 w-16 animate-pulse motion-reduce:animate-none bg-line" />
+                  <div className="h-5 w-20 animate-pulse motion-reduce:animate-none bg-line" />
+                </div>
               </div>
             ))}
         </div>
