@@ -110,7 +110,7 @@ export default function Orders() {
         <p className="mt-3 text-muted">When you place your first order, it will show up here.</p>
         <Link
           to="/shop"
-          className="mt-8 inline-block bg-ink px-8 py-3 text-sm font-medium text-white transition-colors hover:bg-accent"
+          className="mt-8 inline-block rounded-full border border-ink bg-ink px-8 py-3 text-sm font-medium text-white transition-colors hover:bg-accent"
         >
           Shop the collection
         </Link>
