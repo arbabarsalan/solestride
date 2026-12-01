@@ -3,7 +3,7 @@ import { formatPKR } from "../lib/format.js";
 
 export default function ProductCard({ product }) {
   return (
-    <Link to={`/product/${product.slug}`} className="group block">
+    <Link to={`/product/${product.slug}`} className="group block transition-[transform,box-shadow] duration-200 ease-out hover:-translate-y-0.5 hover:shadow-sm motion-reduce:transition-none">
       <div className="overflow-hidden bg-surface">
         <img
           src={product.image_url}
