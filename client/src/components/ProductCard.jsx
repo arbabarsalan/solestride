@@ -8,13 +8,13 @@ export default function ProductCard({ product }) {
         <img
           src={product.image_url}
           alt={product.name}
-          className="aspect-square w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"
+          className="aspect-square w-full object-cover transition-transform duration-200 group-hover:scale-[1.03]"
           loading="lazy"
         />
       </div>
       <div className="mt-4 flex items-start justify-between gap-4">
         <div>
-          <p className="text-xs uppercase tracking-widest text-muted">{product.brand}</p>
+          <p className="text-xs uppercase tracking-widest text-muted transition-colors duration-200 group-hover:text-accent">{product.brand}</p>
           <h3 className="mt-1 font-medium leading-snug">{product.name}</h3>
         </div>
         <p
