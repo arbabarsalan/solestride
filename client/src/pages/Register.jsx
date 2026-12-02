@@ -55,6 +55,8 @@ export default function Register() {
             value={fullName}
             onChange={(e) => setFullName(e.target.value)}
             autoComplete="name"
+            aria-describedby={error ? "register-error" : undefined}
+            aria-invalid={Boolean(error) || undefined}
             className="mt-1.5 w-full border border-line bg-canvas px-3 py-2.5 text-sm focus:border-ink"
           />
         </div>
@@ -68,6 +70,8 @@ export default function Register() {
             value={email}
             onChange={(e) => setEmail(e.target.value)}
             autoComplete="email"
+            aria-describedby={error ? "register-error" : undefined}
+            aria-invalid={Boolean(error) || undefined}
             className="mt-1.5 w-full border border-line bg-canvas px-3 py-2.5 text-sm focus:border-ink"
           />
         </div>
@@ -81,12 +85,14 @@ export default function Register() {
             value={password}
             onChange={(e) => setPassword(e.target.value)}
             autoComplete="new-password"
+            aria-describedby={["register-password-hint", error ? "register-error" : null].filter(Boolean).join(" ")}
+            aria-invalid={Boolean(error) || undefined}
             className="mt-1.5 w-full border border-line bg-canvas px-3 py-2.5 text-sm focus:border-ink"
           />
-          <p className="mt-1 text-xs text-muted">At least 8 characters.</p>
+          <p id="register-password-hint" className="mt-1 text-xs text-muted">At least 8 characters.</p>
         </div>
         {error && (
-          <p role="alert" className="text-sm text-red-700">
+          <p id="register-error" role="alert" className="text-sm text-red-700">
             {error}
           </p>
         )}

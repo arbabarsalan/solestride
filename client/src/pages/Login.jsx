@@ -50,6 +50,8 @@ export default function Login() {
             value={email}
             onChange={(e) => setEmail(e.target.value)}
             autoComplete="email"
+            aria-describedby={error ? "login-error" : undefined}
+            aria-invalid={Boolean(error) || undefined}
             className="mt-1.5 w-full border border-line bg-canvas px-3 py-2.5 text-sm focus:border-ink"
           />
         </div>
@@ -63,11 +65,13 @@ export default function Login() {
             value={password}
             onChange={(e) => setPassword(e.target.value)}
             autoComplete="current-password"
+            aria-describedby={error ? "login-error" : undefined}
+            aria-invalid={Boolean(error) || undefined}
             className="mt-1.5 w-full border border-line bg-canvas px-3 py-2.5 text-sm focus:border-ink"
           />
         </div>
         {error && (
-          <p role="alert" className="text-sm text-red-700">
+          <p id="login-error" role="alert" className="text-sm text-red-700">
             {error}
           </p>
         )}
