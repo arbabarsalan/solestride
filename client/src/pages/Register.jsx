@@ -43,7 +43,8 @@ export default function Register() {
   return (
     <div className="mx-auto max-w-shell px-6 py-16">
       <h1 className="text-3xl font-semibold">Create account</h1>
-      <form onSubmit={handleSubmit} className="mt-8 w-full max-w-sm space-y-4">
+      <div className="mt-8 w-full max-w-sm border border-line bg-canvas p-6 sm:p-8">
+        <form onSubmit={handleSubmit} className="space-y-4">
         <div>
           <label htmlFor="fullName" className="block text-xs uppercase tracking-widest text-muted">
             Full name
@@ -97,6 +98,7 @@ export default function Register() {
           {busy ? "Creating account…" : "Create account"}
         </button>
       </form>
+      </div>
       <p className="mt-6 text-sm text-muted">
         Already have an account?{" "}
         <Link to="/login" className="text-ink underline underline-offset-4 hover:text-accent">

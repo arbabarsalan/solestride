@@ -38,7 +38,8 @@ export default function Login() {
   return (
     <div className="mx-auto max-w-shell px-6 py-16">
       <h1 className="text-3xl font-semibold">Sign in</h1>
-      <form onSubmit={handleSubmit} className="mt-8 w-full max-w-sm space-y-4">
+      <div className="mt-8 w-full max-w-sm border border-line bg-canvas p-6 sm:p-8">
+        <form onSubmit={handleSubmit} className="space-y-4">
         <div>
           <label htmlFor="email" className="block text-xs uppercase tracking-widest text-muted">
             Email
@@ -78,6 +79,7 @@ export default function Login() {
           {busy ? "Signing in…" : "Sign in"}
         </button>
       </form>
+      </div>
       <p className="mt-6 text-sm text-muted">
         New to LIBAS?{" "}
         <Link to="/register" className="text-ink underline underline-offset-4 hover:text-accent">
