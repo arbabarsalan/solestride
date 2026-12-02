@@ -93,7 +93,7 @@ export default function Register() {
         <button
           type="submit"
           disabled={busy}
-          className="w-full bg-ink py-3 text-sm font-medium text-white transition-colors hover:bg-accent disabled:opacity-60"
+          className="w-full rounded-full bg-ink py-3 text-sm font-medium text-white transition-colors hover:bg-accent disabled:opacity-60"
         >
           {busy ? "Creating account…" : "Create account"}
         </button>
