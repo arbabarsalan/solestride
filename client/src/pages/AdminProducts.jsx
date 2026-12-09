@@ -204,13 +204,13 @@ export default function AdminProducts() {
         <div>
           <h1 className="text-3xl font-semibold">Products</h1>
           <p className="mt-1 text-sm text-muted">
-            {products ? `${products.length} products in the catalog` : "Loading…"}
+            {products ? `${products.length} products in the catalog` : <span className="animate-pulse motion-reduce:animate-none">Loading…</span>}
           </p>
         </div>
         <button
           type="button"
           onClick={openNew}
-          className="rounded-full border border-ink bg-ink px-5 py-2 text-sm text-white transition-colors hover:bg-ink/90"
+          className="rounded-full border border-ink bg-ink px-5 py-2 text-sm text-white transition-colors hover:bg-accent"
         >
           + Add product
         </button>
@@ -219,7 +219,7 @@ export default function AdminProducts() {
       {editing && (
         <form
           onSubmit={save}
-          className="mt-8 border border-line bg-canvas p-6"
+          className="mt-8 rounded border border-line bg-canvas p-6 sm:p-8"
           aria-label={editing === "new" ? "Add product" : `Edit ${editing.name}`}
         >
           <h2 className="text-lg font-semibold">
@@ -324,7 +324,7 @@ export default function AdminProducts() {
             <button
               type="submit"
               disabled={saving}
-              className="rounded-full border border-ink bg-ink px-5 py-2 text-sm text-white transition-colors hover:bg-ink/90 disabled:opacity-50"
+              className="rounded-full border border-ink bg-ink px-5 py-2 text-sm text-white transition-colors hover:bg-accent disabled:opacity-50"
             >
               {saving ? "Saving…" : editing === "new" ? "Create product" : "Save changes"}
             </button>
@@ -340,9 +340,14 @@ export default function AdminProducts() {
       )}
 
       {products && products.length === 0 ? (
-        <p className="mt-12 text-muted">No products yet. Use "Add product" to create the first one.</p>
+        <div className="mt-12">
+          <p className="text-muted">No products yet.</p>
+          <p className="mt-2 text-sm text-muted">
+            Use "Add product" to create the first one.
+          </p>
+        </div>
       ) : products ? (
-        <div className="mt-10 overflow-x-auto border-y border-line">
+        <div className="mt-10 overflow-x-auto rounded border border-line bg-surface">
           <table className="w-full min-w-3xl text-left text-sm">
             <thead>
               <tr className="border-b border-line text-xs uppercase tracking-widest text-muted">
@@ -367,7 +372,7 @@ export default function AdminProducts() {
                           loading="lazy"
                         />
                       ) : (
-                        <div className="h-10 w-10 rounded bg-surface" aria-hidden="true" />
+                        <div className="h-10 w-10 rounded border border-line bg-canvas" aria-hidden="true" />
                       )}
                       <div>
                         <p className="font-medium">{product.name}</p>
