@@ -92,7 +92,7 @@ export default function AdminOrders() {
     return (
       <div className="mx-auto max-w-shell px-6 py-24 text-center">
         <h1 className="text-3xl font-semibold">Orders</h1>
-        <p className="mt-3 text-muted">Loading…</p>
+        <p className="mt-3 animate-pulse text-muted motion-reduce:animate-none">Loading…</p>
       </div>
     );
   }
@@ -157,7 +157,7 @@ export default function AdminOrders() {
             type="button"
             onClick={() => setOffset((o) => Math.max(0, o - PAGE_SIZE))}
             disabled={offset === 0}
-            className="border border-line bg-canvas px-3 py-1.5 text-sm text-muted transition-colors hover:border-ink hover:text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ink focus-visible:ring-offset-2 focus-visible:ring-offset-canvas disabled:cursor-not-allowed disabled:opacity-50"
+            className="rounded-full border border-line bg-canvas px-4 py-1.5 text-sm text-muted transition-colors hover:border-ink hover:text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ink focus-visible:ring-offset-2 focus-visible:ring-offset-canvas disabled:cursor-not-allowed disabled:opacity-50"
           >
             Prev
           </button>
@@ -165,7 +165,7 @@ export default function AdminOrders() {
             type="button"
             onClick={() => setOffset((o) => o + PAGE_SIZE)}
             disabled={offset + PAGE_SIZE >= total}
-            className="border border-line bg-canvas px-3 py-1.5 text-sm text-muted transition-colors hover:border-ink hover:text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ink focus-visible:ring-offset-2 focus-visible:ring-offset-canvas disabled:cursor-not-allowed disabled:opacity-50"
+            className="rounded-full border border-line bg-canvas px-4 py-1.5 text-sm text-muted transition-colors hover:border-ink hover:text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ink focus-visible:ring-offset-2 focus-visible:ring-offset-canvas disabled:cursor-not-allowed disabled:opacity-50"
           >
             Next
           </button>
@@ -190,7 +190,7 @@ export default function AdminOrders() {
       ) : visibleOrders.length === 0 ? (
         <p className="mt-12 text-muted">No orders with this status.</p>
       ) : (
-        <div className="mt-10 overflow-x-auto border-y border-line">
+        <div className="mt-10 overflow-x-auto rounded border border-line bg-surface">
           <table className="w-full min-w-3xl text-left text-sm">
             <thead>
               <tr className="border-b border-line text-xs uppercase tracking-widest text-muted">
@@ -224,7 +224,7 @@ export default function AdminOrders() {
                         id={`status-${order.id}`}
                         value={order.status}
                         onChange={(e) => changeStatus(order, e.target.value)}
-                        className="border border-line bg-canvas px-2 py-1 text-xs text-muted focus:border-ink"
+                        className="rounded border border-line bg-canvas px-2 py-1 text-xs text-muted focus:border-ink"
                       >
                         {STATUSES.map((status) => (
                           <option key={status} value={status}>
