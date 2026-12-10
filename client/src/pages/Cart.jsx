@@ -217,7 +217,7 @@ export default function Cart() {
       </div>
 
       <div className="mt-10 flex justify-end">
-        <div className="w-full max-w-sm">
+        <div className="w-full max-w-sm rounded border border-line bg-canvas p-6 sm:p-8">
           <div className="flex justify-between text-sm">
             <span className="text-muted">Subtotal</span>
             <span>{formatPKR(subtotal)}</span>
@@ -237,7 +237,7 @@ export default function Cart() {
           </div>
           <button
             onClick={() => navigate(user ? "/checkout" : "/login")}
-            className="mt-6 w-full bg-ink py-4 text-sm font-medium text-white transition-colors hover:bg-accent"
+            className="mt-6 w-full rounded-full bg-ink py-4 text-sm font-medium text-white transition-colors hover:bg-accent"
           >
             {user ? "Checkout" : "Sign in to check out"}
           </button>
