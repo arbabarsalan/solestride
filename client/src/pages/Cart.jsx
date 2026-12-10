@@ -134,14 +134,14 @@ export default function Cart() {
     <div className="mx-auto max-w-shell px-6 py-16">
       <h1 className="text-3xl font-semibold">Your cart</h1>
 
-      <div className="mt-10 divide-y divide-line border-y border-line">
+      <div className="mt-10 space-y-4">
         {items.map((item) => (
           <div
             key={`${item.product_id}:${item.size}`}
-            className={`flex gap-6 overflow-hidden transition-[max-height,opacity,padding] duration-300 ease-out motion-reduce:transition-none ${
+            className={`rounded border border-line bg-surface p-4 sm:p-6 ${
               removing[rowKey(item)]
-                ? "max-h-0 py-0 opacity-0"
-                : "max-h-64 opacity-100"
+                ? "opacity-0 transition-opacity duration-300 ease-out motion-reduce:transition-none"
+                : "opacity-100"
             }`}
           >
             <Link to={`/product/${item.slug}`} className="shrink-0">
@@ -165,7 +165,7 @@ export default function Cart() {
                 </p>
               </div>
               <div className="flex items-center gap-4">
-                <div className="flex items-center border border-line">
+                <div className="flex items-center rounded-full border border-line bg-canvas">
                   <button
                     onClick={() => updateQty(item.product_id, item.size, item.qty - 1)}
                     disabled={item.qty <= 1}
