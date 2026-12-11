@@ -116,11 +116,11 @@ export default function OrderDetail() {
         <PaymentBadge method={order.payment_method} />
       </p>
 
-      <div className="mt-10 divide-y divide-line border-y border-line">
+      <div className="mt-10 space-y-3">
         {order.items.map((item) => (
           <div
             key={item.id}
-            className="flex flex-wrap items-baseline justify-between gap-x-8 gap-y-2 py-6"
+            className="flex flex-wrap items-baseline justify-between gap-x-8 gap-y-2 rounded border border-line bg-surface px-6 py-5"
           >
             <div>
               <p className="font-medium">{item.product_name}</p>
@@ -135,7 +135,7 @@ export default function OrderDetail() {
         ))}
       </div>
 
-      <div className="mt-8 flex items-baseline justify-between">
+      <div className="mt-4 flex items-baseline justify-between rounded border border-line bg-canvas px-6 py-5">
         <span className="text-sm text-muted">Total</span>
         <span className="text-xl font-semibold">{formatPKR(order.total_cents)}</span>
       </div>
