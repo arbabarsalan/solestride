@@ -69,13 +69,13 @@ export default function Orders() {
     return (
       <div className="mx-auto max-w-shell px-6 py-16">
         <h1 className="text-3xl font-semibold">Your orders</h1>
-        <div className="mt-10 divide-y divide-line border-y border-line" aria-busy="true">
+        <div className="mt-10 space-y-3" aria-busy="true">
           {skeletonReady &&
             [0, 1, 2].map((row) => (
               <div
                 key={row}
                 aria-hidden="true"
-                className="flex items-center justify-between gap-x-8 py-6"
+                className="flex items-center justify-between gap-x-8 rounded border border-line bg-surface px-6 py-6"
               >
                 <div className="space-y-2">
                   <div className="h-4 w-24 animate-pulse motion-reduce:animate-none bg-line" />
@@ -124,12 +124,12 @@ export default function Orders() {
     <div className="mx-auto max-w-shell px-6 py-16">
       <h1 className="text-3xl font-semibold">Your orders</h1>
 
-      <div className="mt-10 divide-y divide-line border-y border-line">
+      <div className="mt-10 space-y-3">
         {orders.slice(0, visibleCount).map((order) => (
           <Link
             key={order.id}
             to={`/account/orders/${order.id}`}
-            className="flex flex-wrap items-center justify-between gap-x-8 gap-y-3 py-6 transition-colors hover:bg-surface"
+            className="flex flex-wrap items-center justify-between gap-x-8 gap-y-3 rounded border border-line bg-surface px-6 py-5 transition-colors hover:border-ink"
           >
             <div className="min-w-40">
               <p className="font-medium">Order #{order.id}</p>
@@ -149,7 +149,7 @@ export default function Orders() {
           <button
             type="button"
             onClick={() => setVisibleCount((count) => count + 5)}
-            className="border border-line px-8 py-3 text-sm font-medium transition-colors hover:border-ink hover:bg-surface"
+            className="rounded-full border border-line px-8 py-3 text-sm font-medium transition-colors hover:border-ink hover:bg-surface"
           >
             Show more
           </button>
