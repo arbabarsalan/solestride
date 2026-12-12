@@ -43,7 +43,7 @@ export default function Register() {
   return (
     <div className="mx-auto max-w-shell px-6 py-16">
       <h1 className="text-3xl font-semibold">Create account</h1>
-      <div className="mt-8 w-full max-w-sm border border-line bg-canvas p-6 sm:p-8">
+      <div className="mt-8 w-full max-w-sm rounded border border-line bg-canvas p-6 sm:p-8">
         <form onSubmit={handleSubmit} className="space-y-4">
         <div>
           <label htmlFor="fullName" className="block text-xs uppercase tracking-widest text-muted">
@@ -57,7 +57,7 @@ export default function Register() {
             autoComplete="name"
             aria-describedby={error ? "register-error" : undefined}
             aria-invalid={Boolean(error) || undefined}
-            className="mt-1.5 w-full border border-line bg-canvas px-3 py-2.5 text-sm focus:border-ink"
+            className="mt-1.5 w-full rounded border border-line bg-canvas px-3 py-2.5 text-sm focus:border-ink"
           />
         </div>
         <div>
@@ -72,7 +72,7 @@ export default function Register() {
             autoComplete="email"
             aria-describedby={error ? "register-error" : undefined}
             aria-invalid={Boolean(error) || undefined}
-            className="mt-1.5 w-full border border-line bg-canvas px-3 py-2.5 text-sm focus:border-ink"
+            className="mt-1.5 w-full rounded border border-line bg-canvas px-3 py-2.5 text-sm focus:border-ink"
           />
         </div>
         <div>
@@ -87,7 +87,7 @@ export default function Register() {
             autoComplete="new-password"
             aria-describedby={["register-password-hint", error ? "register-error" : null].filter(Boolean).join(" ")}
             aria-invalid={Boolean(error) || undefined}
-            className="mt-1.5 w-full border border-line bg-canvas px-3 py-2.5 text-sm focus:border-ink"
+            className="mt-1.5 w-full rounded border border-line bg-canvas px-3 py-2.5 text-sm focus:border-ink"
           />
           <p id="register-password-hint" className="mt-1 text-xs text-muted">At least 8 characters.</p>
         </div>

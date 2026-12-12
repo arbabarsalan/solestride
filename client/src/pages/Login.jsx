@@ -38,7 +38,7 @@ export default function Login() {
   return (
     <div className="mx-auto max-w-shell px-6 py-16">
       <h1 className="text-3xl font-semibold">Sign in</h1>
-      <div className="mt-8 w-full max-w-sm border border-line bg-canvas p-6 sm:p-8">
+      <div className="mt-8 w-full max-w-sm rounded border border-line bg-canvas p-6 sm:p-8">
         <form onSubmit={handleSubmit} className="space-y-4">
         <div>
           <label htmlFor="email" className="block text-xs uppercase tracking-widest text-muted">
@@ -52,7 +52,7 @@ export default function Login() {
             autoComplete="email"
             aria-describedby={error ? "login-error" : undefined}
             aria-invalid={Boolean(error) || undefined}
-            className="mt-1.5 w-full border border-line bg-canvas px-3 py-2.5 text-sm focus:border-ink"
+            className="mt-1.5 w-full rounded border border-line bg-canvas px-3 py-2.5 text-sm focus:border-ink"
           />
         </div>
         <div>
@@ -67,7 +67,7 @@ export default function Login() {
             autoComplete="current-password"
             aria-describedby={error ? "login-error" : undefined}
             aria-invalid={Boolean(error) || undefined}
-            className="mt-1.5 w-full border border-line bg-canvas px-3 py-2.5 text-sm focus:border-ink"
+            className="mt-1.5 w-full rounded border border-line bg-canvas px-3 py-2.5 text-sm focus:border-ink"
           />
         </div>
         {error && (
