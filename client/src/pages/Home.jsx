@@ -28,7 +28,7 @@ export default function Home() {
           </p>
           <Link
             to="/shop"
-            className="mt-8 inline-block bg-ink px-8 py-3 text-sm font-medium text-white transition-colors hover:bg-accent"
+            className="mt-8 inline-block rounded-full border border-ink bg-ink px-8 py-3 text-sm font-medium text-white transition-colors hover:bg-accent"
           >
             Shop the collection
           </Link>
