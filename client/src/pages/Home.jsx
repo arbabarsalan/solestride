@@ -33,7 +33,7 @@ export default function Home() {
             Shop the collection
           </Link>
         </div>
-        <div className="bg-surface">
+        <div className="overflow-hidden bg-surface">
           <img
             src="/assets/classic-kurta-off-white.jpg"
             alt="Classic Kurta in off-white"
