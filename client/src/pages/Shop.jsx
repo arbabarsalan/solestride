@@ -69,7 +69,7 @@ export default function Shop() {
           type="button"
           aria-pressed={!category}
           onClick={() => pickCategory("")}
-          className={`rounded-full px-4 py-2 text-sm transition-colors ${
+          className={`rounded-full px-4 py-2 text-sm transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ink focus-visible:ring-offset-2 focus-visible:ring-offset-canvas ${
             category
               ? "border border-line text-muted hover:border-ink"
               : "border border-ink bg-ink text-white"
@@ -83,7 +83,7 @@ export default function Shop() {
             type="button"
             aria-pressed={category === c.slug}
             onClick={() => pickCategory(c.slug)}
-            className={`rounded-full px-4 py-2 text-sm transition-colors ${
+            className={`rounded-full px-4 py-2 text-sm transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ink focus-visible:ring-offset-2 focus-visible:ring-offset-canvas ${
               category === c.slug
                 ? "border border-ink bg-ink text-white"
                 : "border border-line text-muted hover:border-ink"
