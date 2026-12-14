@@ -69,7 +69,7 @@ export default function Product() {
       </nav>
 
       <div className="mt-8 grid gap-12 md:grid-cols-2">
-        <div className="bg-surface">
+        <div className="overflow-hidden bg-surface">
           <img
             src={product.image_url}
             alt={product.name}
@@ -112,7 +112,7 @@ export default function Product() {
             aria-label={`Add ${product.name}${size ? `, size ${size}` : ""} to cart`}
             onClick={handleAdd}
             disabled={!size || soldOut}
-            className="mt-8 w-full bg-ink py-4 text-sm font-medium text-white transition-colors hover:bg-accent disabled:cursor-not-allowed disabled:bg-line disabled:text-muted md:w-auto md:px-16"
+            className="mt-8 w-full rounded-full bg-ink py-4 text-sm font-medium text-white transition-colors hover:bg-accent disabled:cursor-not-allowed disabled:bg-line disabled:text-muted md:w-auto md:px-16"
           >
             {soldOut ? "Sold out" : added ? "Added to cart" : size ? "Add to cart" : "Pick a size"}
           </button>
