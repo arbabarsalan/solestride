@@ -191,7 +191,7 @@ export default function Checkout() {
         </div>
         <Link
           to="/shop"
-          className="mt-10 inline-block bg-ink px-8 py-3 text-sm font-medium text-white transition-colors hover:bg-accent"
+          className="mt-10 inline-block rounded-full bg-ink px-8 py-3 text-sm font-medium text-white transition-colors hover:bg-accent"
         >
           Continue shopping
         </Link>
@@ -209,7 +209,7 @@ export default function Checkout() {
         <p className="mt-3 text-muted">Add something before checking out.</p>
         <Link
           to="/shop"
-          className="mt-8 inline-block bg-ink px-8 py-3 text-sm font-medium text-white transition-colors hover:bg-accent"
+          className="mt-8 inline-block rounded-full bg-ink px-8 py-3 text-sm font-medium text-white transition-colors hover:bg-accent"
         >
           Shop the collection
         </Link>
@@ -320,7 +320,7 @@ export default function Checkout() {
           <button
             type="submit"
             disabled={placing}
-            className="w-full bg-ink py-4 text-sm font-medium text-white transition-colors hover:bg-accent disabled:opacity-60"
+            className="w-full rounded-full bg-ink py-4 text-sm font-medium text-white transition-colors hover:bg-accent disabled:opacity-60"
           >
             {placing ? "Placing order…" : `Place order (${formatPKR(total)})`}
           </button>
