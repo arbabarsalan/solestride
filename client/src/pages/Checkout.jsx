@@ -285,7 +285,7 @@ export default function Checkout() {
             )}
           </fieldset>
 
-          <div className="border border-line bg-canvas p-4">
+          <div className="rounded border border-line bg-canvas p-4">
             <h2 className="text-xs uppercase tracking-widest text-muted">Review</h2>
             <div aria-live="polite" className="mt-3 space-y-1 text-sm">
               <p className={`font-medium ${form.full_name.trim() ? "" : "text-muted/60"}`}>
@@ -311,7 +311,7 @@ export default function Checkout() {
           {error && (
             <p
               role="alert"
-              className="border border-line border-l-2 border-l-red-700 bg-surface px-4 py-3 text-sm text-red-700"
+              className="rounded border border-line border-l-2 border-l-red-700 bg-surface px-4 py-3 text-sm text-red-700"
             >
               {error}
             </p>
@@ -326,7 +326,7 @@ export default function Checkout() {
           </button>
         </form>
 
-        <div className="self-start border border-line bg-canvas p-6">
+        <div className="self-start rounded border border-line bg-canvas p-6">
           <h2 className="text-xs uppercase tracking-widest text-muted">Order summary</h2>
           <div className="mt-4 divide-y divide-line border-y border-line">
             {items.map((item) => (
@@ -334,7 +334,7 @@ export default function Checkout() {
                 <img
                   src={item.image_url}
                   alt={item.name}
-                  className="h-16 w-16 bg-surface object-cover"
+                  className="h-16 w-16 rounded bg-surface object-cover"
                 />
                 <div className="flex-1">
                   <p className="text-sm font-medium">{item.name}</p>
