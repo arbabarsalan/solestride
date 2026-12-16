@@ -219,7 +219,7 @@ export default function AdminProducts() {
       {editing && (
         <form
           onSubmit={save}
-          className="mt-8 rounded border border-line bg-canvas p-6 sm:p-8"
+          className="mt-8 rounded border border-line bg-surface p-6 sm:p-8"
           aria-label={editing === "new" ? "Add product" : `Edit ${editing.name}`}
         >
           <h2 className="text-lg font-semibold">
@@ -231,7 +231,7 @@ export default function AdminProducts() {
               <input
                 value={form.name}
                 onChange={(e) => setField("name", e.target.value)}
-                className="mt-1 w-full border border-line bg-white px-3 py-2 text-ink focus:border-ink focus:outline-none"
+                className="mt-1 w-full rounded border border-line bg-canvas px-3 py-2 text-ink focus:border-ink focus:outline-none"
               />
             </label>
             <label className="text-sm">
@@ -239,7 +239,7 @@ export default function AdminProducts() {
               <input
                 value={form.brand}
                 onChange={(e) => setField("brand", e.target.value)}
-                className="mt-1 w-full border border-line bg-white px-3 py-2 text-ink focus:border-ink focus:outline-none"
+                className="mt-1 w-full rounded border border-line bg-canvas px-3 py-2 text-ink focus:border-ink focus:outline-none"
               />
             </label>
             <label className="text-sm sm:col-span-2">
@@ -248,7 +248,7 @@ export default function AdminProducts() {
                 rows={3}
                 value={form.description}
                 onChange={(e) => setField("description", e.target.value)}
-                className="mt-1 w-full border border-line bg-white px-3 py-2 text-ink focus:border-ink focus:outline-none"
+                className="mt-1 w-full rounded border border-line bg-canvas px-3 py-2 text-ink focus:border-ink focus:outline-none"
               />
             </label>
             <label className="text-sm">
@@ -256,7 +256,7 @@ export default function AdminProducts() {
               <select
                 value={form.category_id}
                 onChange={(e) => setField("category_id", e.target.value)}
-                className="mt-1 w-full border border-line bg-white px-3 py-2 text-ink focus:border-ink focus:outline-none"
+                className="mt-1 w-full rounded border border-line bg-canvas px-3 py-2 text-ink focus:border-ink focus:outline-none"
               >
                 <option value="">(none)</option>
                 {categories.map((category) => (
@@ -274,7 +274,7 @@ export default function AdminProducts() {
                 step="1"
                 value={form.price_rupees}
                 onChange={(e) => setField("price_rupees", e.target.value)}
-                className="mt-1 w-full border border-line bg-white px-3 py-2 text-ink focus:border-ink focus:outline-none"
+                className="mt-1 w-full rounded border border-line bg-canvas px-3 py-2 text-ink focus:border-ink focus:outline-none"
               />
             </label>
             <label className="text-sm">
@@ -285,7 +285,7 @@ export default function AdminProducts() {
                 step="1"
                 value={form.stock}
                 onChange={(e) => setField("stock", e.target.value)}
-                className="mt-1 w-full border border-line bg-white px-3 py-2 text-ink focus:border-ink focus:outline-none"
+                className="mt-1 w-full rounded border border-line bg-canvas px-3 py-2 text-ink focus:border-ink focus:outline-none"
               />
             </label>
             <label className="text-sm">
@@ -294,7 +294,7 @@ export default function AdminProducts() {
                 value={form.sizes}
                 onChange={(e) => setField("sizes", e.target.value)}
                 placeholder="S, M, L"
-                className="mt-1 w-full border border-line bg-white px-3 py-2 text-ink focus:border-ink focus:outline-none"
+                className="mt-1 w-full rounded border border-line bg-canvas px-3 py-2 text-ink focus:border-ink focus:outline-none"
               />
             </label>
             <label className="text-sm">
@@ -303,7 +303,7 @@ export default function AdminProducts() {
                 value={form.colors}
                 onChange={(e) => setField("colors", e.target.value)}
                 placeholder="Off-white, Teal"
-                className="mt-1 w-full border border-line bg-white px-3 py-2 text-ink focus:border-ink focus:outline-none"
+                className="mt-1 w-full rounded border border-line bg-canvas px-3 py-2 text-ink focus:border-ink focus:outline-none"
               />
             </label>
             <label className="text-sm sm:col-span-2">
@@ -311,7 +311,7 @@ export default function AdminProducts() {
               <input
                 value={form.image_url}
                 onChange={(e) => setField("image_url", e.target.value)}
-                className="mt-1 w-full border border-line bg-white px-3 py-2 text-ink focus:border-ink focus:outline-none"
+                className="mt-1 w-full rounded border border-line bg-canvas px-3 py-2 text-ink focus:border-ink focus:outline-none"
               />
             </label>
           </div>
