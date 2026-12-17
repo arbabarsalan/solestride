@@ -258,6 +258,7 @@ export default function Checkout() {
               <label className="flex cursor-pointer items-center gap-3 text-sm">
                 <input
                   type="radio"
+                  className="mt-0.5 h-4 w-4 flex-none appearance-none rounded-full border border-line bg-canvas transition-colors hover:border-ink checked:border-[5px] checked:border-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ink focus-visible:ring-offset-2 focus-visible:ring-offset-canvas"
                   name="payment"
                   value="cod"
                   checked={paymentMethod === "cod"}
@@ -269,6 +270,7 @@ export default function Checkout() {
                 <label className="flex cursor-pointer items-center gap-3 text-sm">
                   <input
                     type="radio"
+                    className="mt-0.5 h-4 w-4 flex-none appearance-none rounded-full border border-line bg-canvas transition-colors hover:border-ink checked:border-[5px] checked:border-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ink focus-visible:ring-offset-2 focus-visible:ring-offset-canvas"
                     name="payment"
                     value="stripe"
                     checked={paymentMethod === "stripe"}
